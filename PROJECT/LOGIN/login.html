@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICCT Online Student Library</title>
+
+  <link rel="stylesheet" href="login.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+  <img src="background.png" class="bg-image" alt="Background">
+
+  <div class="top-text">
+    CAINTA &nbsp; ANGONO &nbsp; SAN MATEO &nbsp; ANTIPOLO &nbsp;
+    BINANGONAN &nbsp; COGEO &nbsp; TAYTAY
+  </div>
+
+  <div class="wrapper">
+    <img src="logo.png" class="logo" alt="Logo">
+    <h1>ICCT ONLINE STUDENT LIBRARY</h1>
+
+    <div class="buttons" id="mainButtons">
+      <button class="button" onclick="showLogin()">Log in</button>
+      <button class="button" onclick="showSignup()">Sign up</button>
+    </div>
+
+    <div class="footer">
+      <div class="footer-left">
+        <a class="link" href="https://icct.edu.ph/"><i class='bx bx-globe'></i>www.icct.edu.ph</a>
+        <a class="link" href="https://icct.edu.ph/"><i class='bx bx-envelope'></i> info@icct.edu.ph</a>
+        <a class="link" href="https://icct.edu.ph/cainta-main-campus/"><i class='bx bx-location-plus'></i> ICCT
+          Building, V.V. Soliven Ave. II, Cainta</a>
+      </div>
+
+      <div class="footer-right">
+        <p><i class='bx bx-phone'></i> (02)7001.4228</p>
+        <p><i class='bx bx-mobile'></i> 09478954228 (SMART)</p>
+        <p><i class='bx bx-mobile'></i> 09328724228 (SMART)</p>
+        <p><i class='bx bx-mobile'></i> 09178142228 (GLOBE)</p>
+      </div>
+    </div>
+
+    <!-- FORM OVERLAY -->
+    <div class="form-overlay" id="formOverlay">
+      <div class="form-box" id="formBox"></div>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+
+</html>
